@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7_MatheusJose</title>
+    <link rel="stylesheet" href="7_MatheusJose.css">
+    <style>body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background-color: #f0f0f0;
+}
+
+.container {
+  text-align: center;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+input {
+  display: block;
+  width: 250px;
+  padding: 10px;
+  margin: 10px auto;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+#message {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #333;
+}
+</style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Foco em Caixas de Texto</h1>
+        <input type="text" id="input1" placeholder="Primeira caixa de texto" onclick="mostrePrimeiraCaixa()" onblur="mostrePerdeuFoco()">
+        <input type="text" id="input2" placeholder="Segunda caixa de texto">
+        <p id="message"></p>
+    </div>
+
+    <script src="7_MatheusJose.js">
+const messageElement = document.getElementById('message')
+function mostrePrimeiraCaixa(){
+  messageElement.textContent = 'primeira caixa ativa';
+  messageElement.style.color = 'green';
+}
+function mostrePerdeuFoco(){
+  messageElement.textContent='perdeu o foco';
+  messageElement.style.color = 'red';
+}
+</script>
+</body>
+</html>
+
+
